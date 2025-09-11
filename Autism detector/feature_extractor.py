@@ -69,8 +69,9 @@ def generate_column_names():
     return columns
 
 def save_features():
-    autistic_folder = r'C:\Users\hp\OneDrive\Desktop\Autism detector\Autistic'
-    non_autistic_folder = r'C:\Users\hp\OneDrive\Desktop\Autism detector\Non Autistic'
+    autistic_folder = r'C:\Users\hp\OneDrive\Desktop\Autism detection system\Autism detector\Autistic'
+    non_autistic_folder = r'C:\Users\hp\OneDrive\Desktop\Autism detection system\Autism detector\Non Autistic'
+
 
     autistic_data = []
     non_autistic_data = []
